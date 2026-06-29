@@ -1,0 +1,28 @@
+{
+  "functions": {
+    "api/**/*.php": {
+      "runtime": "vercel-php@0.6.0"
+    },
+    "app/**/*.php": {
+      "runtime": "vercel-php@0.6.0"
+    },
+    "login/**/*.php": {
+      "runtime": "vercel-php@0.6.0"
+    },
+    "register/**/*.php": {
+      "runtime": "vercel-php@0.6.0"
+    },
+    "*.php": {
+      "runtime": "vercel-php@0.6.0"
+    }
+  },
+  "routes": [
+    { "src": "/api/1.2/", "dest": "/api/1.2/index.php" },
+    { "src": "/api/1.1/", "dest": "/api/1.1/index.php" },
+    { "src": "/api/1.0/", "dest": "/api/1.0/index.php" },
+    { "src": "/login/", "dest": "/login/index.php" },
+    { "src": "/register/", "dest": "/register/index.php" },
+    { "src": "/app/", "dest": "/app/index.php" },
+    { "src": "/(.*)", "dest": "/$1" }
+  ]
+}

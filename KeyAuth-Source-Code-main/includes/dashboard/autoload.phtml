@@ -1,0 +1,7 @@
+<?php
+
+include_once __DIR__ . '/../credentials.php'; // reference credentials
+
+foreach (glob(__DIR__ . "/*.php") as $filename) {
+    include $filename;
+}
